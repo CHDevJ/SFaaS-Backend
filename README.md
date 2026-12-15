@@ -3,6 +3,8 @@
 > 조립 라인 설비의 PLC 데이터를 실시간으로 받아 설비 상태·알람·생산량·재고 소진 시점을 보여 주는 Spring Boot 백엔드
 > **백엔드 A 담당**: 인증·계정·기준정보·설비 조회, 설비 데이터 수집 안정화
 >
+> **시연 영상**: [YouTube](https://www.youtube.com/watch?v=QaAxkNaUPLw) · **API 문서**: [Swagger UI](https://chdevj.github.io/SFaaS-Backend/swagger/)
+>
 > 실행 방법은 [docs/PROJECT_SETUP.md](docs/PROJECT_SETUP.md), API 계약은 [docs/openapi.yaml](docs/openapi.yaml)을 참고한다.
 
 ![Java](https://img.shields.io/badge/Java-21-007396?logo=openjdk&logoColor=white)
